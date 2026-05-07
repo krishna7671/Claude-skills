@@ -1,0 +1,23 @@
+{
+  "plugin": {
+    "marketplace": [
+      {
+        "name": "claude-code-skills",
+        "source": "alirezarezvani/claude-skills",
+        "description": "233+ production-ready skills and plugins for Claude Code",
+        "url": "https://github.com/alirezarezvani/claude-skills"
+      }
+    ],
+    "installed": [
+      "engineering-skills@claude-code-skills",
+      "engineering-advanced-skills@claude-code-skills",
+      "product-skills@claude-code-skills",
+      "marketing-skills@claude-code-skills",
+      "ra-qm-skills@claude-code-skills",
+      "pm-skills@claude-code-skills",
+      "c-level-skills@claude-code-skills",
+      "business-growth-skills@claude-code-skills",
+      "finance-skills@claude-code-skills"
+    ]
+  }
+}
