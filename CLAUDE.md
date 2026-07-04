@@ -6,7 +6,7 @@ This repository contains 173+ production-ready skills and plugins for Claude Cod
 
 ```
 .
-├── engineering-team/         # 36 core engineering skills
+├── engineering-team/         # 37 core engineering skills
 ├── engineering/              # 25 advanced engineering skills (POWERFUL tier)
 ├── product-team/             # 15 product skills
 ├── marketing-skill/          # 44 marketing skills (7 pods)

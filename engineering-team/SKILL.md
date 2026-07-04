@@ -1,6 +1,6 @@
 ---
 name: "engineering-skills"
-description: "36 production-ready engineering skills for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. Architecture, frontend, backend, fullstack, QA, DevOps, security, AI/ML, data engineering."
+description: "37 production-ready engineering skills for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. Architecture, frontend, backend, fullstack, QA, DevOps, security, AI/ML, data engineering."
 version: 1.1.0
 author: Alireza Rezvani
 license: MIT
@@ -20,7 +20,7 @@ agents:
 
 # Engineering Skills
 
-36 production-ready engineering skills for software teams.
+37 production-ready engineering skills for software teams.
 
 ## Quick Start
 
@@ -90,6 +90,7 @@ npx agent-skills-cli add alirezarezvani/claude-skills/engineering-team
 | Incident Commander | `incident-commander/` | Incident coordination |
 | Snowflake Development | `snowflake-development/` | Snowflake SQL, data warehousing |
 | Stripe Integration | `stripe-integration-expert/` | Payments, webhooks, subscriptions |
+| Google Maps Scraper | `google-maps-scraper/` | Local Docker scraper, lead-list extraction |
 
 ## Python Tools
 
