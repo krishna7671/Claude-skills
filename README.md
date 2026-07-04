@@ -1,9 +1,9 @@
 # Claude Code Skills & Plugins Library
 
-> 233+ production-ready skills and plugins for Claude Code and 10 other AI coding tools.
+> 234+ production-ready skills and plugins for Claude Code and 10 other AI coding tools.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Skills](https://img.shields.io/badge/skills-233+-blue)](https://github.com/alirezarezvani/claude-skills)
+[![Skills](https://img.shields.io/badge/skills-234+-blue)](https://github.com/alirezarezvani/claude-skills)
 [![Platforms](https://img.shields.io/badge/platforms-11-green)](https://github.com/alirezarezvani/claude-skills)
 
 ## Marketplace Source
@@ -18,7 +18,7 @@ This repository mirrors the [alirezarezvani/claude-skills](https://github.com/al
 
 | Bundle | Skills | Domain |
 |--------|--------|--------|
-| `engineering-skills` | 36 | Core engineering: architecture, frontend, backend, QA, DevOps, security, AI/ML |
+| `engineering-skills` | 37 | Core engineering: architecture, frontend, backend, QA, DevOps, security, AI/ML |
 | `engineering-advanced-skills` | 25 | Advanced: agents, RAG, MCP, CI/CD, database design, observability |
 | `product-skills` | 14 | Product management, UX research, design systems, SaaS scaffolding |
 | `marketing-skills` | 44 | Content, SEO, CRO, channels, growth, intelligence, sales enablement |
@@ -32,7 +32,7 @@ This repository mirrors the [alirezarezvani/claude-skills](https://github.com/al
 
 ```
 # Install by domain
-/plugin install engineering-skills@claude-code-skills          # 36 core engineering
+/plugin install engineering-skills@claude-code-skills          # 37 core engineering
 /plugin install engineering-advanced-skills@claude-code-skills  # 25 POWERFUL-tier
 /plugin install product-skills@claude-code-skills               # 14 product skills
 /plugin install marketing-skills@claude-code-skills             # 44 marketing skills
@@ -62,7 +62,7 @@ This repository mirrors the [alirezarezvani/claude-skills](https://github.com/al
 │       ├── focused-fix.md            # Feature repair protocol
 │       ├── update-docs.md            # Doc sync pipeline
 │       └── seo-auditor.md            # SEO audit command
-├── engineering-team/                 # 36 core engineering skills
+├── engineering-team/                 # 37 core engineering skills
 ├── engineering/                      # 25 advanced engineering skills
 ├── product-team/                     # 14 product skills
 ├── marketing-skill/                  # 44 marketing skills
